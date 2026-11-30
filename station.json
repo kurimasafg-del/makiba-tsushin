@@ -19,7 +19,7 @@
  "languages": [
   "ja"
  ],
- "logo": "character/base.png",
+ "logo": "logo.svg",
  "name": "牧場通信",
  "repo": "https://github.com/monoradio102/myradio",
  "schedule": {
