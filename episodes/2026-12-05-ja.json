@@ -54,7 +54,13 @@
     "site": "HoYoverse",
     "title": "『プチプラネット』公式サイト",
     "url": "https://planet.hoyoverse.com/ja-jp/home"
-   }
+   },
+   "points": [
+    "12月4日に正式リリース",
+    "事前登録は世界で1,000万人を突破",
+    "12月11日から「雪見シーズン」"
+   ],
+   "url": "https://planet.hoyoverse.com/ja-jp/home"
   },
   {
    "label": "『牧場物語』×『プチプラネット』プロデューサー対談",
@@ -95,7 +101,12 @@
     "site": "電ファミニコゲーマー",
     "title": "『牧場物語』シリーズマネージャー×『プチプラネット』プロデューサー対談",
     "url": "https://news.denfaminicogamer.jp/interview/261203p"
-   }
+   },
+   "points": [
+    "両プロデューサーの特別対談が公開",
+    "イラスト交流企画も始動"
+   ],
+   "url": "https://news.denfaminicogamer.jp/interview/261203p"
   },
   {
    "label": "「マイ星農園」とコラボ情報",
@@ -128,7 +139,12 @@
     "site": "Gamer",
     "title": "「プチプラネット」リリース直前生放送でコラボ企画を一挙公開",
     "url": "https://www.gamer.ne.jp/news/202612030041/"
-   }
+   },
+   "points": [
+    "加藤トマトファームと「マイ星農園」始動",
+    "12月19日からGiGOコラボ開催"
+   ],
+   "url": "https://www.gamer.ne.jp/news/202612030041/"
   },
   {
    "label": "冬のトマト",
@@ -164,7 +180,12 @@
     "site": "織田トマト",
     "title": "季節によってトマトの美味しさは違う",
     "url": "https://odatomato.com/2022/04/tomato-season-2/"
-   }
+   },
+   "points": [
+    "冬のトマトはハウスで加温栽培",
+    "樹につながる時間が長く、味が濃くなる"
+   ],
+   "url": "https://odatomato.com/2022/04/tomato-season-2/"
   }
  ],
  "closing": [
